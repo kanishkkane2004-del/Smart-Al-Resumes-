@@ -1,0 +1,8 @@
+{
+  "name": "Smart Resume Builder AI",
+  "description": "Professional AI-powered resume builder with versatile templates (Professional, Modern, Creative, Minimal), real-time optimization, and multi-format export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
